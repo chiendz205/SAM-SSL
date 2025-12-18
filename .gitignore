@@ -1,0 +1,14 @@
+sam_env/
+__pycache__/
+*.pth
+*.pyc
+*.ipynb_checkpoints
+assets/
+pseudo_masks/
+test/
+train/
+val/
+*.log
+*.tmp
+models/
+dino_checkpoints/
