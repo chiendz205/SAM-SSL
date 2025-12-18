@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+numpy
+opencv-python
+scikit-learn
+matplotlib
+tqdm
+pillow
+streamlit
+# Nếu cần, cài segment-anything từ source hoặc repo chính thức
